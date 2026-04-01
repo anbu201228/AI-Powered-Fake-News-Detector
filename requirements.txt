@@ -1,0 +1,10 @@
+numpy==1.24.4
+pandas
+scikit-learn
+nltk
+matplotlib
+seaborn
+streamlit
+plotly
+joblib
+requests
